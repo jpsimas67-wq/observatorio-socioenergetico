@@ -84,3 +84,37 @@ https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/anuario-estatist
 ### Situação da validação
 
 A primeira consulta às fontes oficiais foi realizada. Ainda precisamos baixar os arquivos, conferir os dicionários e verificar os nomes e limites territoriais dos bairros antes de confirmar os indicadores.
+
+## 8. Dados encontrados no IBGE — Censo 2022
+
+Arquivo: Agregados_por_bairros_basico_BR_20260520.zip
+
+Fonte: IBGE — Censo Demográfico 2022
+Escala: bairros
+Município: Salvador — BA
+
+| Variável | Descrição |
+|---|---|
+| V0001 | Total de pessoas |
+| V0002 | Total de domicílios |
+| V0003 | Total de domicílios particulares |
+| V0004 | Total de domicílios coletivos |
+| V0005 | Média de moradores em domicílios particulares ocupados |
+| V0006 | Percentual de domicílios particulares ocupados imputados |
+| V0007 | Total de domicílios particulares ocupados |
+| V0008 | Total de domicílios de uso ocasional |
+| V0009 | Total de domicílios particulares permanentes vagos |
+
+### Valores encontrados
+
+| Indicador | Beiru / Tancredo Neves | Pernambués |
+|---|---:|---:|
+| Total de pessoas | 38.329 | 52.564 |
+| Total de domicílios | 19.870 | 27.278 |
+| Domicílios particulares | 19.866 | 27.274 |
+| Domicílios coletivos | 4 | 4 |
+| Média de moradores | 2,5 | 2,4 |
+| Percentual de domicílios imputados | 0,0231 | 0,0418 |
+| Domicílios particulares ocupados | 15.458 | 21.568 |
+| Domicílios de uso ocasional | 1.119 | 823 |
+| Domicílios particulares permanentes vagos | 3.289 | 4.883 |
