@@ -51,3 +51,36 @@ https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/anuario-estatist
 ## 6. Situação da pesquisa
 
 Pesquisa inicial realizada. A próxima etapa será baixar os arquivos oficiais, conferir os dicionários de dados e validar os indicadores antes de selecioná-los para o banco de dados.
+
+## 7. Primeira verificação das fontes oficiais
+
+### IBGE — Censo Demográfico 2022
+
+Foram identificados arquivos oficiais de agregados por bairros e por setores censitários, além de arquivos específicos sobre características urbanísticas do entorno dos domicílios.
+
+A disponibilidade desses arquivos permite investigar a comparação territorial entre Beiru/Tancredo Neves e Pernambués.
+
+Fonte:
+https://www.ibge.gov.br/estatisticas/sociais/populacao/22827-censo-demografico-2022.html
+
+### IPEA — Atlas da Vulnerabilidade Social
+
+Foi identificada publicação com dados da Região Metropolitana de Salvador para os anos de 2000 e 2010, utilizando Unidades de Desenvolvimento Humano (UDHs).
+
+A compatibilidade dessas unidades com os bairros estudados ainda precisa ser verificada.
+
+Fonte:
+https://ivs.ipea.gov.br/
+
+### EPE — Anuário Estatístico de Energia Elétrica
+
+Foram identificados dados de consumo de energia elétrica e número de consumidores por unidades federativas, regiões e outros recortes.
+
+Os dados estaduais da Bahia serão utilizados apenas como contextualização energética, não como valores específicos dos bairros.
+
+Fonte:
+https://www.epe.gov.br/pt/publicacoes-dados-abertos/publicacoes/anuario-estatistico-de-energia-eletrica
+
+### Situação da validação
+
+A primeira consulta às fontes oficiais foi realizada. Ainda precisamos baixar os arquivos, conferir os dicionários e verificar os nomes e limites territoriais dos bairros antes de confirmar os indicadores.
