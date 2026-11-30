@@ -1,0 +1,21 @@
+# Node.js
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Testes
+.pytest_cache/
+.coverage
+
+# Arquivos privados
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/
