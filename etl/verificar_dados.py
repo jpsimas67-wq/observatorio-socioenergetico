@@ -1,30 +1,31 @@
+import pandas as pd
 
-# Dados básicos do Censo 2022 - IBGE
+# Ler os dados selecionados do IBGE
+arquivo = "dados/ibge/bairros_selecionados.csv"
+df = pd.read_csv(arquivo, encoding="utf-8-sig")
 
-bairros = {
-    "Beiru / Tancredo Neves": {
-        "populacao": 38329,
-        "domicilios": 19870,
-        "domicilios_ocupados": 15458,
-        "media_moradores": 2.5
-    },
-    "Pernambues": {
-        "populacao": 52564,
-        "domicilios": 27278,
-        "domicilios_ocupados": 21568,
-        "media_moradores": 2.4
-    }
-}
+print("\nVERIFICAÇÃO DE DADOS AUSENTES")
+print(df.isnull().sum())
 
-print("RELATORIO DE DADOS - IBGE CENSO 2022")
-print("-" * 45)
+# Salvar relatório de qualidade
+df.isnull().sum().to_csv(
+    "dados/ibge/relatorio_qualidade.csv",
+    header=["valores_ausentes"]
+)
 
-for bairro, dados in bairros.items():
-    print(f"\nBairro: {bairro}")
-    for indicador, valor in dados.items():
-        print(f"{indicador}: {valor}")
+print("\nRelatório de qualidade salvo com sucesso!")
 
-    if dados["populacao"] > 0 and dados["domicilios"] > 0:
-        print("Validacao: dados basicos preenchidos.")
+print("RELATÓRIO DE VALIDAÇÃO - IBGE")
+print("-" * 40)
+
+# Verificar os dados dos bairros
+for _, bairro in df.iterrows():
+    print(f"\nBairro: {bairro['NM_BAIRRO']}")
+    print(f"População: {bairro['v0001']}")
+    print(f"Domicílios: {bairro['v0002']}")
+    print(f"Domicílios particulares: {bairro['v0003']}")
+
+    if bairro["v0001"] > 0 and bairro["v0002"] > 0:
+        print("Validação: dados preenchidos.")
     else:
-        print("Validacao: verificar dados ausentes.")
+        print("Validação: verificar dados.")
