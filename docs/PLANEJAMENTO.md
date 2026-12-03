@@ -74,4 +74,13 @@ A disponibilidade, o período e a escala geográfica dos dados serão verificado
 
 ## 10. Status
 
-Planejamento inicial e estruturação do projeto.
+- [x] Planejamento e organização.
+- [x] Pesquisa inicial de indicadores e fontes.
+- [x] Extração e organização dos dados do IBGE.
+- [x] Armazenamento dos dados no Supabase.
+- [x] Desenvolvimento do frontend.
+- [x] Construção de gráficos e mapas.
+- [x] Deploy na Vercel.
+- [x] Testes automatizados básicos dos dados.
+- [ ] Complementação e validação dos indicadores socioenergéticos.
+- [ ] Revisão final da documentação e metodologia.

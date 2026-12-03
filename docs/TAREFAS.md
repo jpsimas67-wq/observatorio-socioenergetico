@@ -18,46 +18,45 @@
 - [ ] Finalizar a seleção dos indicadores
 
 ## Etapa 3 — ETL
-- [ ] Preparar ambiente Python
-- [ ] Obter os dados
-- [ ] Limpar e padronizar os dados
+- [x] Preparar ambiente Python
+- [x] Obter os dados do IBGE
+- [ ] Limpar e padronizar completamente os dados
 - [ ] Tratar valores ausentes
-- [ ] Validar os dados
-- [ ] Gerar relatório de qualidade
+- [x] Realizar validações básicas dos dados
+- [x] Gerar relatório inicial de qualidade
 
 ## Etapa 4 — Banco de dados
-- [ ] Criar projeto Supabase
-- [ ] Planejar tabelas
-- [ ] Criar tabelas no PostgreSQL
-- [ ] Importar os dados tratados
-- [ ] Configurar segurança e permissões
-- [ ] Testar consultas
+- [x] Criar projeto Supabase
+- [x] Planejar tabelas
+- [x] Criar tabelas no PostgreSQL
+- [x] Importar os dados tratados
+- [x] Configurar segurança e permissões
+- [x] Testar consultas e integração com o frontend
 
 ## Etapa 5 — Frontend
-- [ ] Configurar React e Vite
-- [ ] Criar layout do dashboard
-- [ ] Desenvolver as telas obrigatórias
+- [x] Configurar React e Vite
+- [x] Criar layout do dashboard
+- [x] Desenvolver as telas obrigatórias
 
 ## Etapa 6 — Gráficos e mapas
-- [ ] Integrar Recharts
-- [ ] Integrar Leaflet
-- [ ] Desenvolver pelo menos 6 visualizações
+- [x] Integrar Recharts
+- [x] Integrar Leaflet
+- [x] Desenvolver pelo menos 6 visualizações
 
 ## Etapa 7 — Deploy
-- [ ] Preparar aplicação para publicação
-- [ ] Publicar na Vercel
-- [ ] Testar aplicação publicada
+- [x] Preparar aplicação para publicação
+- [x] Publicar na Vercel
+- [x] Testar aplicação publicada
 
 ## Etapa 8 — Finalização
-- [ ] Elaborar análise dos resultados
-- [ ] Revisar documentação
-- [ ] Preparar apresentação
+- [ ] Elaborar e revisar a análise dos resultados
+- [ ] Revisar documentação e metodologia
+- [x] Preparar apresentação
 
 ## Status geral
 
-O projeto possui estrutura inicial, documentação de planejamento,
-catálogo de indicadores e uma primeira coleta de dados do IBGE
-para Beiru / Tancredo Neves e Pernambués.
+O projeto possui estrutura, documentação inicial, dados do IBGE para os dois bairros, banco de dados Supabase integrado ao frontend, dashboard com gráficos e mapa, telas obrigatórias implementadas e aplicação publicada na Vercel.
 
-A validação das variáveis coletadas e as etapas de ETL, banco de dados,
-frontend, visualizações e publicação ainda estão pendentes.
+Foram criados e executados testes automatizados básicos para verificar os dados selecionados.
+
+Ainda são necessárias a validação das variáveis coletadas, a complementação dos indicadores socioenergéticos, a melhoria do processo de ETL e a revisão final da documentação e análise dos resultados.
