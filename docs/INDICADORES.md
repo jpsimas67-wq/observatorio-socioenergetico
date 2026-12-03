@@ -118,3 +118,20 @@ Município: Salvador — BA
 | Domicílios particulares ocupados | 15.458 | 21.568 |
 | Domicílios de uso ocasional | 1.119 | 823 |
 | Domicílios particulares permanentes vagos | 3.289 | 4.883 |
+
+## 9. Segunda coleta de dados do IBGE
+
+Arquivo: Agregados_por_bairros_caracteristicas_domicilio1_BR_20261021
+
+Fonte: IBGE — Censo Demográfico 2022
+Escala: bairros
+Município: Salvador — BA
+
+Foram localizados dados para os dois bairros estudados:
+
+| Bairro | Código do bairro | V00001 |
+|---|---:|---:|
+| Beiru / Tancredo Neves | 2927408018 | 15454 |
+| Pernambués | 2927408117 | 21561 |
+
+Observação: os dados brutos foram localizados e coletados. As descrições das variáveis V00001 a V00089 ainda precisam ser conferidas no dicionário específico desse arquivo. Portanto, os valores não devem ser interpretados como indicadores definitivos antes dessa validação.

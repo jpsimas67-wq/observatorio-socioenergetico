@@ -4,17 +4,18 @@
 - [x] Criar estrutura inicial do projeto
 - [x] Criar README
 - [x] Criar documento de planejamento
-- [ ] Criar repositório no GitHub
+- [x] Criar repositório no GitHub
 - [ ] Organizar o backlog da equipe
 
 ## Etapa 2 — Pesquisa de dados
-- [ ] Pesquisar indicadores do IBGE
-- [ ] Pesquisar indicadores do IPEA
-- [ ] Pesquisar dados da EPE
-- [ ] Identificar os anos de referência
-- [ ] Verificar escalas geográficas
-- [ ] Registrar fontes e links
-- [ ] Selecionar pelo menos 12 indicadores candidatos
+- [x] Criar catálogo inicial com 13 indicadores candidatos
+- [x] Localizar dados básicos do IBGE para os dois bairros
+- [x] Coletar dados do arquivo de características dos domicílios
+- [ ] Conferir as descrições das variáveis coletadas
+- [ ] Pesquisar e validar indicadores do IPEA
+- [ ] Pesquisar e validar dados da EPE
+- [ ] Verificar anos e escalas geográficas
+- [ ] Finalizar a seleção dos indicadores
 
 ## Etapa 3 — ETL
 - [ ] Preparar ambiente Python
@@ -35,32 +36,28 @@
 ## Etapa 5 — Frontend
 - [ ] Configurar React e Vite
 - [ ] Criar layout do dashboard
-- [ ] Criar tela de visão geral
-- [ ] Criar tela de comparação territorial
-- [ ] Criar tela de mapa
-- [ ] Criar tela de análise energética
-- [ ] Criar tela de metodologia e fontes
-- [ ] Implementar filtros
+- [ ] Desenvolver as telas obrigatórias
 
 ## Etapa 6 — Gráficos e mapas
-- [ ] Implementar gráficos com Recharts
-- [ ] Implementar mapas com Leaflet
-- [ ] Criar pelo menos 6 visualizações funcionais
-- [ ] Validar os dados exibidos
+- [ ] Integrar Recharts
+- [ ] Integrar Leaflet
+- [ ] Desenvolver pelo menos 6 visualizações
 
 ## Etapa 7 — Deploy
-- [ ] Conectar GitHub à Vercel
-- [ ] Configurar variáveis de ambiente
-- [ ] Realizar deploy
+- [ ] Preparar aplicação para publicação
+- [ ] Publicar na Vercel
 - [ ] Testar aplicação publicada
 
 ## Etapa 8 — Finalização
-- [ ] Escrever análise comparativa
-- [ ] Documentar metodologia
-- [ ] Documentar limitações
+- [ ] Elaborar análise dos resultados
+- [ ] Revisar documentação
 - [ ] Preparar apresentação
-- [ ] Testar demonstração final
 
 ## Status geral
 
-Projeto em fase de planejamento e estruturação.
+O projeto possui estrutura inicial, documentação de planejamento,
+catálogo de indicadores e uma primeira coleta de dados do IBGE
+para Beiru / Tancredo Neves e Pernambués.
+
+A validação das variáveis coletadas e as etapas de ETL, banco de dados,
+frontend, visualizações e publicação ainda estão pendentes.
